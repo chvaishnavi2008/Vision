@@ -1,0 +1,13 @@
+node_modules
+dist
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+.git
+.github
+README.md
+Dockerfile
+vercel.json
+api

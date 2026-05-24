@@ -1,0 +1,6 @@
+{
+  "name": "YourVision 3D Eyewear Luxe",
+  "description": "Premium 3D eyewear ecommerce showcase featuring rotating interactive models, AI virtual try-on, and real-time smart styling.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
